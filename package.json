@@ -13,5 +13,8 @@
     "path": ">=0.12.7",
     "@mailchimp/mailchimp_marketing": "*",
     "@atproto/api": "*"
+  },
+  "overrides": {
+    "zod": "^4.6.7"
   }
 }
