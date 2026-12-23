@@ -6,13 +6,12 @@
     "start": "node ./server.js"
   },
   "dependencies": {
+    "@atproto/api": "*",
     "body-parser": ">=1.18.2",
     "express": ">=4.16.2",
-    "tedious": "^20.6.0",
     "fs": "*",
     "path": ">=0.12.7",
-    "@mailchimp/mailchimp_marketing": "*",
-    "@atproto/api": "*"
+    "tedious": "^20.6.0"
   },
   "overrides": {
     "zod": "^4.6.7"
